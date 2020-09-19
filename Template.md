@@ -101,5 +101,5 @@
 
 * 默认方法：表单post提交，提交键为**r**，提交值为评论框所在页面地址，我用到了{[nowpath]}直接替换为**window.location.href**  
 
-* query方法：在请求加上r={[nowpath]}，例如请求登出可以直接这样**'u.php?q=destroy&r='+encodeURIComponent('{[nowpath]}')**  
-  请求登录可以直接这样**'oa/?r='+encodeURIComponent('{[nowpath]}')**  
+* query方法：在请求加上r={[nowpath]}，例如请求登出可以直接这样\'u.php?q=destroy&r=\'+encodeURIComponent(\'{[nowpath]}\')  
+  请求登录可以直接这样\'oa/?r=\'+encodeURIComponent(\'{[nowpath]}\')  
