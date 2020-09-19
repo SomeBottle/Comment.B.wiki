@@ -19,3 +19,19 @@
 * {{ReplyBtn}}-{{ReplyBtnEnd}}之间是评论下方的**回复按钮**  
 * {{DeleteBtn}}-{{DeleteBtnEnd}}之间是评论下方的**删除按钮**
 * {{MoreSubBtn}}-{{MoreSubBtnEnd}}之间是子评论（回复）下方的**展开更多**按钮，当**有回复没有加载**的时候，会显示这个  
+
+### 模板替换符  
+* {[CommentBTop]}用来替换成上述***LoginTop**有关内容  
+* {[aid]}会被替换为每个评论框**在页面中的独有ID**，用于防串线  
+* {[Comments]}用来渲染**评论列表**  
+* {[CommentBBottom]}用来渲染上述**Bottom***有关内容
+* {[akey]}用来替换评论框**初始化时候获得的akey属性**，可以理解为是一个页面标识  
+* {[mainpath]}用来替换为**你在comment.b.js头部mainpath**里设置的内容  
+* {[nowpath]}等价于**window.location.href**  
+* {[user]}用于在顶部替换**用户名**，只能**在{{LoginTop}}中**使用
+* {[avatar]}用于在评论项目中替换头像，只能在{{**Comment*Item**}}中使用
+* {[blog]}用于在评论项目中替换用户名url，只能在{{**Comment*Item**}}中使用
+* {[username]}用于在评论项目中替换用户名，只能在{{**Comment*Item**}}中使用
+* {[content]}用于替换评论内容，只能在{{**Comment*Item**}}中使用
+* {[commentpics]}用于替换为图片容器{{**Comment*PicsCon**}}中的内容，只能在{{**Comment*Item**}}中使用  
+* 
