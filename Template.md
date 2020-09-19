@@ -24,7 +24,7 @@
 * {[CommentBTop]}用来替换成上述***LoginTop**有关内容  
 * {[aid]}会被替换为每个评论框**在页面中的独有ID**，用于防串线  
 * {[Comments]}用来渲染**评论列表**  
-* {[CommentBBottom]}用来渲染上述**Bottom***有关内容
+* {[CommentBBottom]}用来渲染上述\*Bottom\*有关内容
 * {[akey]}用来替换评论框**初始化时候获得的akey属性**，可以理解为是一个页面标识  
 * {[mainpath]}用来替换为**你在comment.b.js头部mainpath**里设置的内容  
 * {[nowpath]}等价于**window.location.href**  
@@ -34,4 +34,14 @@
 * {[username]}用于在评论项目中替换用户名，只能在{{**Comment*Item**}}中使用
 * {[content]}用于替换评论内容，只能在{{**Comment*Item**}}中使用
 * {[commentpics]}用于替换为图片容器{{**Comment*PicsCon**}}中的内容，只能在{{**Comment*Item**}}中使用  
-* 
+* {[date]}用于在评论项目中替换日期，只能在{{**Comment*Item**}}中使用
+* {[replybtn]}用于在评论项目中替换回复按钮，只能在{{**Comment*Item**}}中使用
+* {[deletebtn]}用于在评论项目中替换删除按钮，只能在{{**Comment*Item**}}中使用
+* {[ReplyContent]}用于在评论项目中替换**回复楼层**，只能在{{**Comment*Item**}}中使用
+* {[MoreSubBtn]}用于在评论项目中替换为**展开更多**按钮，只能在{{**Comment*Item**}}中使用
+* {[Pics]}用于替换为{{**Comment*Pics**}}中的内容，只能在{{**Comment*PicsCon**}}中使用
+* {[ImgUrl]}用于替换为图片URL，只能在{{**Comment*Pics**}}中使用
+* {[CommentsNum]}用于替换为评论数目，只能在{{Bottom}}中使用
+* {[rid]}用于替换为每个评论项目的特有RID，只能在{{**Comment*Item**}}和{{***Btn**}}中使用
+* {[mrid]}用于替换为回复楼层对应的**主评论RID**，只能在{{MoreSubBtn}}中使用  
+* {[rpart]}用于替换为**当前回复楼层展开的进度**，只能在{{MoreSubBtn}}中使用
