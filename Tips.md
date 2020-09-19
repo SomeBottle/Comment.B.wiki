@@ -3,7 +3,7 @@
   https://github.com文字没有分离开  
   https://github.com 文字成功分离开  
 
-* 在部分使用pjax的博客中可能出现Comment.B.js尚未载入但已经执行你放在页面的CB.const()的问题，这样只需要把文章页面中的改成：  
+* 在部分使用pjax的博客中可能出现Comment.B.js尚未载入但已经执行你放在页面的CB.const()并**报错**的问题，这样只需要把文章页面中的改成：  
   ```javascript
   try{CB.const()}catch{}  
   ```
