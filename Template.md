@@ -15,4 +15,7 @@
 * {{CommentReplyPics}}-{{CommentReplyPicsEnd}}之间是子评论**装进容器**的图片
 * {{Bottom}}-{{BottomEnd}}之间是在所有评论下方的底部内容，主要用于显示**共有xxx条评论**一类的内容  
 * {{BottomMore}}-{{BottomMoreEnd}}之间是在所有评论下方的底部内容，当**有评论没有加载**的时候不会显示上面Bottom里的内容而是BottomMore  
-* 
+* {{NoConfigBottom}}-{{NoConfigBottomEnd}}之间是在所有评论下方的底部内容，当**评论框没有配置相应域名**的时候不会显示上面Bottom和BottomMore里的内容而是这个
+* {{ReplyBtn}}-{{ReplyBtnEnd}}之间是评论下方的**回复按钮**  
+* {{DeleteBtn}}-{{DeleteBtnEnd}}之间是评论下方的**删除按钮**
+* {{MoreSubBtn}}-{{MoreSubBtnEnd}}之间是子评论（回复）下方的**展开更多**按钮，当**有回复没有加载**的时候，会显示这个  
